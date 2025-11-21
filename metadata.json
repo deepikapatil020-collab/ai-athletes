@@ -1,0 +1,8 @@
+{
+  "name": "SportSentinel AI",
+  "description": "Next-gen athlete talent assessment platform featuring AI-simulated video analysis, cheat detection, performance benchmarking, and gamified progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
